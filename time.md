@@ -2,3 +2,22 @@ Time analysis of the algorithm compare to last assignment Ex2:
 Type of my computer for analysis:
 
 ![WhatsApp Image 2021-12-27 at 21 02 47](https://user-images.githubusercontent.com/93703549/147500181-34b9842f-e4f7-4dc8-83c6-f30568227c89.jpeg)
+
+
+
+
+
+
+
+
+
+
+
+**Computer information**
+Device name	DESKTOP-2IQM7II
+Processor	11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz   2.30 GHz
+Installed RAM	16.0 GB (15.7 GB usable)
+Device ID	89BCF75A-3AEF-4F71-BF3A-766DC75AF34C
+Product ID	00330-54020-20314-AAOEM
+System type	64-bit operating system, x64-based processor
+Pen and touch	No pen or touch input is available for this display
