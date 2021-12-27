@@ -13,7 +13,7 @@ Type of my computer for analysis:
 
 
 
-**Computer information**
+#**Computer information**
 Device name	DESKTOP-2IQM7II
 Processor	11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz   2.30 GHz
 Installed RAM	16.0 GB (15.7 GB usable)
