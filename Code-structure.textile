@@ -1,5 +1,5 @@
-#**Graphalgo.py**                                                              
- # Class functions ✔ 
+# **Graphalgo.py**  - Class functions ✔                                                             
+
 - load 
 - save 
 - shortest path 
@@ -7,9 +7,9 @@
 - TSP
 - center
 
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                                                                    
-#**DIGraph.py**
- # Class functions ✔ 
+                                                               
+# **DIGraph.py** -  Class functions ✔ 
+ 
 - size v 
 - size e 
 - get_all_v
