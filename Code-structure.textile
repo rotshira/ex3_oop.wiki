@@ -1,25 +1,25 @@
 #**Graphalgo.py**                                                              
  # Class functions ✔ 
-load 
-save 
-shortest path 
-is connected 
-TSP
-center
+- load 
+- save 
+- shortest path 
+- is connected 
+- TSP
+- center
 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                                                                    
 #**DIGraph.py**
  # Class functions ✔ 
-size v 
-size e 
-get_all_v
-all_out_egdes_from_node 
-all_in_egdes_from_node 
-add node
-add edge
-remove node
-remove edge
-mc
+- size v 
+- size e 
+- get_all_v
+- all_out_egdes_from_node 
+- all_in_egdes_from_node 
+- add node
+- add edge
+-remove node
+- remove edge
+- mc
 
 
 
