@@ -42,3 +42,8 @@ Device ID	89BCF75A-3AEF-4F71-BF3A-766DC75AF34C
 Product ID	00330-54020-20314-AAOEM
 System type	64-bit operating system, x64-based processor
 Pen and touch	No pen or touch input is available for this display
+
+
+ #**run the code:**
+Download the codes. Create a new GraphAlgo() object and then upload the relevant JSON file using the load_from_json functions in GraphAlgo.
+Run the functions-and done!!!
